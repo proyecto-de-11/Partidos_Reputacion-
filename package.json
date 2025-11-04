@@ -1,5 +1,5 @@
 {
-  "name": "node-express-api",
+  "name": "express-api",
   "description": "Simple api sample in Node",
   "version": "1.0.0",
   "private": true,
@@ -16,5 +16,6 @@
   },
   "devDependencies": {
     "nodemon": "^3.0.1"
-  }
+  },
+  "keywords": []
 }
